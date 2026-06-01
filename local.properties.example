@@ -1,0 +1,4 @@
+# Renomeie este arquivo para local.properties e ajuste o caminho do SDK
+# sdk.dir=/Users/seu_usuario/Library/Android/sdk        (macOS)
+# sdk.dir=C\:\\Users\\seu_usuario\\AppData\\Local\\Android\\Sdk  (Windows)
+# sdk.dir=/home/seu_usuario/Android/Sdk                 (Linux)

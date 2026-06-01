@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.exemplo.biblioteca.app-mergeDebugResources-31:/layout/activity_livros_emprestados.xml",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_livros_emprestados.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-mergeDebugResources-31:/layout/item_livro.xml",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/item_livro.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-mergeDebugResources-31:/layout/activity_pesquisa_livros.xml",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_pesquisa_livros.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-mergeDebugResources-31:/layout/activity_usuarios_cadastrados.xml",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_usuarios_cadastrados.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-mergeDebugResources-31:/layout/activity_cadastro_usuario.xml",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_cadastro_usuario.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-mergeDebugResources-31:/layout/item_usuario.xml",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/item_usuario.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-mergeDebugResources-31:/layout/activity_emprestimo.xml",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_emprestimo.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-mergeDebugResources-31:/layout/activity_login.xml",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-mergeDebugResources-31:/layout/item_emprestimo.xml",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/item_emprestimo.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-mergeDebugResources-31:/layout/activity_menu.xml",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_menu.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-mergeDebugResources-31:/layout/activity_cadastro_livro.xml",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_cadastro_livro.xml"
+    }
+]

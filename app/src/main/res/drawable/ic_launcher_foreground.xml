@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Ícone de livro centralizado no launcher -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,54m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,30H20c-2.2,0 -4,1.8 -4,4v40c0,2.2 1.8,4 4,4h50c2.2,0 4,-1.8 4,-4V34c0,-2.2 -1.8,-4 -4,-4H54l-9,-9 -9,9zM54,70H30V66h24v4zM66,62H30v-4h36v4zM66,54H30v-4h36v4z"/>
+</vector>

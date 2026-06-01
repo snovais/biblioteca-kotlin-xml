@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores primárias Material Design 3 -->
+    <color name="md_theme_primary">#1565C0</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#D6E4FF</color>
+    <color name="md_theme_onPrimaryContainer">#001945</color>
+
+    <!-- Cores secundárias -->
+    <color name="md_theme_secondary">#575E71</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#DBE2F9</color>
+    <color name="md_theme_onSecondaryContainer">#141B2C</color>
+
+    <!-- Cores de superfície -->
+    <color name="md_theme_background">#F8F9FF</color>
+    <color name="md_theme_onBackground">#191C22</color>
+    <color name="md_theme_surface">#FFFFFF</color>
+    <color name="md_theme_onSurface">#191C22</color>
+    <color name="md_theme_onSurfaceVariant">#44474F</color>
+    <color name="md_theme_surfaceVariant">#E1E2EC</color>
+
+    <!-- Cores de erro -->
+    <color name="md_theme_error">#B3261E</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+
+    <!-- Cores adicionais -->
+    <color name="md_theme_outline">#74777F</color>
+    <color name="status_available">#2E7D32</color>
+    <color name="status_borrowed">#C62828</color>
+</resources>

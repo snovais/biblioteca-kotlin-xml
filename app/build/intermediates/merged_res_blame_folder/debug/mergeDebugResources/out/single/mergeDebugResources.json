@@ -1,0 +1,146 @@
+[
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/layout_activity_livros_emprestados.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_livros_emprestados.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/drawable_ic_lock.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/layout_activity_menu.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_menu.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/layout_item_livro.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/item_livro.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/drawable_ic_person.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/drawable_badge_background.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/drawable/badge_background.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/drawable_ic_search.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/layout_activity_login.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/layout_item_emprestimo.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/item_emprestimo.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/drawable_ic_people.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/drawable/ic_people.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/drawable_spinner_background.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/drawable/spinner_background.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/drawable_ic_book_open.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/drawable/ic_book_open.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/drawable_ic_library.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/drawable/ic_library.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/drawable_badge_emprestado.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/drawable/badge_emprestado.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/layout_activity_usuarios_cadastrados.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_usuarios_cadastrados.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/layout_activity_cadastro_usuario.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_cadastro_usuario.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/drawable_ic_swap.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/drawable/ic_swap.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/layout_item_usuario.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/item_usuario.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/layout_activity_emprestimo.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_emprestimo.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/drawable_ic_person_add.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/drawable/ic_person_add.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/layout_activity_cadastro_livro.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_cadastro_livro.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/layout_activity_pesquisa_livros.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/layout/activity_pesquisa_livros.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/drawable_ic_book_add.xml.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/drawable/ic_book_add.xml"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.exemplo.biblioteca.app-debug-32:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.exemplo.biblioteca.app-main-34:/mipmap-hdpi/ic_launcher_round.png"
+    }
+]

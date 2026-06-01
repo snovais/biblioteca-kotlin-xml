@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BibliotecaMobile">
+
+        <!-- Tela de Login é a principal (launcher) -->
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Menu Principal -->
+        <activity
+            android:name=".activities.MenuActivity"
+            android:exported="false" />
+
+        <!-- Cadastro de Livro -->
+        <activity
+            android:name=".activities.CadastroLivroActivity"
+            android:exported="false" />
+
+        <!-- Cadastro de Usuário -->
+        <activity
+            android:name=".activities.CadastroUsuarioActivity"
+            android:exported="false" />
+
+        <!-- Pesquisa de Livros -->
+        <activity
+            android:name=".activities.PesquisaLivrosActivity"
+            android:exported="false" />
+
+        <!-- Usuários Cadastrados -->
+        <activity
+            android:name=".activities.UsuariosCadastradosActivity"
+            android:exported="false" />
+
+        <!-- Empréstimo de Livros -->
+        <activity
+            android:name=".activities.EmprestimoActivity"
+            android:exported="false" />
+
+        <!-- Livros Emprestados -->
+        <activity
+            android:name=".activities.LivrosEmprestadosActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
